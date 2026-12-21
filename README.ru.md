@@ -7,9 +7,7 @@ _English version: [README.md](README.md)_
 </p>
 
 <p align="center">
-  <a href="LICENSE">
-    <img src="https://img.shields.io/badge/license-CC0--1.0-blue" alt="License">
-  </a>
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
   <a href="https://github.com/ipanalytics/Tor-Radar/actions">
     <img src="https://img.shields.io/github/actions/workflow/status/ipanalytics/Tor-Radar/tor-radar.yml?branch=main" alt="CI">
   </a>
@@ -269,9 +267,8 @@ Tor-Radar/
 
 ## Лицензия
 
-Распространяется под лицензией CC0-1.0.
+MITNC-1.0 (MIT + No Claude) — полный текст в [`LICENSE`](./LICENSE). Сторонние данные и источники сохраняют свои условия.
 
-См. [`LICENSE`](./LICENSE).
 
 ---
 
