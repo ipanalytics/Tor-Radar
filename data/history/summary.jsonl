@@ -1,4 +1,3 @@
-{"asns": 1074, "bandwidth": 187642116752, "countries": 84, "danIps": 10616, "danOnlyIps": 24, "exits": 3258, "generatedAt": "2026-08-02T15:29:25Z", "guards": 3968, "ips": 11524, "middles": 3632, "relays": 10858}
 {"asns": 1074, "bandwidth": 187459954504, "countries": 84, "danIps": 10616, "danOnlyIps": 27, "exits": 3258, "generatedAt": "2026-08-02T17:18:38Z", "guards": 3969, "ips": 11522, "middles": 3629, "relays": 10856}
 {"asns": 1073, "bandwidth": 187017152642, "countries": 84, "danIps": 10655, "danOnlyIps": 10, "exits": 3257, "generatedAt": "2026-08-02T19:36:53Z", "guards": 3964, "ips": 11525, "middles": 3637, "relays": 10858}
 {"asns": 1074, "bandwidth": 183802420766, "countries": 84, "danIps": 10655, "danOnlyIps": 9, "exits": 3255, "generatedAt": "2026-08-02T21:12:07Z", "guards": 3975, "ips": 11523, "middles": 3628, "relays": 10858}
@@ -718,3 +717,4 @@
 {"asns": 1039, "bandwidth": 170290298108, "countries": 84, "danIps": 10694, "danOnlyIps": 4, "exits": 3203, "generatedAt": "2026-12-30T23:45:58Z", "guards": 4305, "ips": 11343, "middles": 3094, "relays": 10602}
 {"asns": 1040, "bandwidth": 170279554064, "countries": 84, "danIps": 10694, "danOnlyIps": 3, "exits": 3202, "generatedAt": "2026-12-31T01:04:47Z", "guards": 4310, "ips": 11343, "middles": 3090, "relays": 10602}
 {"asns": 1041, "bandwidth": 170305341193, "countries": 84, "danIps": 10694, "danOnlyIps": 52, "exits": 3185, "generatedAt": "2026-12-31T09:30:20Z", "guards": 4317, "ips": 11339, "middles": 3089, "relays": 10591}
+{"asns": 1040, "bandwidth": 170510768096, "countries": 84, "danIps": 10721, "danOnlyIps": 10, "exits": 3181, "generatedAt": "2026-12-31T17:55:56Z", "guards": 4295, "ips": 11333, "middles": 3114, "relays": 10590}
